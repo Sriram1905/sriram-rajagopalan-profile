@@ -13,8 +13,9 @@ Public career portal for Sriram Rajagopalan, data science manager.
 
 - Never invent biographical or career content. Use bracketed placeholders like `[ Like This ]` for anything not explicitly provided.
 - Sentence case headings.
-- No features beyond what each prompt specifies.
-- Verify `next build` passes before finishing any task.
+- Do what I asked and nothing beyond it. If you notice other work worth doing, list it at the end and leave it alone.
+- Verify `next build` passes once, when the task is finished. Don't repeat a passing check unless I ask.
+- Animation and layout changes need my eyes: tell me what to look at instead of claiming they look right.
 
 ## Personal work page (/projects)
 
